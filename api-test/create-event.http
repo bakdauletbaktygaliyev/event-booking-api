@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+content-Type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAZXhhbXBsZS5jb20iLCJleHAiOjE3ODI4NjIyOTQsInVzZXJJZCI6MX0.q3AdR8pkRSlXv-yOhyCGTm64XIq-2CzLDPXUZil68QI
+
+{
+  "name": "Test Event",
+  "description": "Test event N1",
+  "location": "A test location ALM",
+  "dateTime": "2025-01-01T15:30:00.000Z"
+}
